@@ -1,0 +1,51 @@
+<style>
+  font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      background-color: #f4f4f9;
+      margin: 0;
+    }
+
+    /* Card Container */
+    .photo-card {
+      background: #ffffff;
+      padding: 16px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      text-align: center;
+      width: 300px;
+    }
+
+    /* Image Styling */
+    .photo-card img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    /* Caption and Black Heart Styling */
+    .caption {
+      margin-top: 12px;
+      font-size: 18px;
+      color: #333333;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .black-heart {
+      color: #000000;
+      font-size: 24px;
+      transition: transform 0.2s ease;
+      cursor: pointer;
+    }
+
+    /* Subtle hover animation */
+    .black-heart:hover {
+      transform: scale(1.25);
+    }
+  </style>
